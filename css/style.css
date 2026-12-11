@@ -354,22 +354,6 @@ p { margin: 0 0 0.9rem; }
   margin-top: 1rem;
 }
 
-.programme-pages {
-  display: grid;
-  gap: 1rem;
-  margin-top: 1.2rem;
-}
-
-.programme-pages a { display: block; }
-
-.programme-pages img {
-  display: block;
-  width: 100%;
-  height: auto;
-  background: white;
-  border: 1px solid var(--line);
-}
-
 .committees {
   display: grid;
   grid-template-columns: 1fr 1fr;
